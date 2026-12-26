@@ -23,6 +23,7 @@ Differentiable variational spinor and gauge-covariant physics models trained wit
 - **Exact Non-Abelian Group Extrapolation:** **`100.00%`** exact generalization from `L = 12 → 128` on both order-120 `2I` (`SU(2)`) and `S_5` (`SO(5)`) where Looped Transformers collapse `< 1%` by `L = 32`.
 - **`v11 / v12 / v12.5` 2D Hex PDE & C++20 SIMD:** `8.6K`-param pure-physics spinor–pond PDE beats a fair `31.3K` Wall-Battery CNN **`92.17%`** (`9×9 1-ply`) and **`93.50%`** (`11×11` zero-shot `1-ply`); `2.43–32.01 KiB` INT8 C++20 SIMD engines beat the published `9×9` Hex equal-clock reference curve (`84.0% / 82.0% / 75.5%` @ `5 / 20 / 50 ms`).
 - **Radical Scientific Honesty:** [`LAB_CHRONICLE.md`](https://github.com/johnnyschroter/spinor-physics-lab/blob/main/LAB_CHRONICLE.md) documents **18 falsified hypotheses and audit-caught bugs** alongside every win.
+- **Theoretical Credit:** Built directly on the foundational variational spinor & field-physics insights of **Korobochka (`@cirnosad`)** — including [*Relativistic Soliton Mechanics*](https://doi.org/10.5281/zenodo.18109461) (archived in [`references/`](https://github.com/johnnyschroter/spinor-physics-lab/tree/main/references)) and [`evaccorp/MarsMV4`](https://github.com/evaccorp/MarsMV4).
 
 ---
 
